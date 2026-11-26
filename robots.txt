@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fitnrizz.app/sitemap.xml
+Sitemap: https://fitnrizz.com/sitemap.xml
